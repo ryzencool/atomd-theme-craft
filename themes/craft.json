@@ -83,10 +83,6 @@
     "h3": {
       "font-weight": "600"
     },
-    "pre": {
-      "border": "1px solid var(--code-border)",
-      "border-radius": "8px"
-    },
     "code": {
       "background-color": "#e9eaea",
       "border-radius": "5px"
