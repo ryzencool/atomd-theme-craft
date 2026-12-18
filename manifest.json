@@ -1,0 +1,20 @@
+{
+  "id": "theme-craft",
+  "name": "Craft theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.11.0",
+  "description": "Craft-style: a soft grey window, white rounded page cards, pill tabs and near-black ink.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "craft",
+        "name": "Craft",
+        "path": "themes/craft.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-craft"
+}
