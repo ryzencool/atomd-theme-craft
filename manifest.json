@@ -1,7 +1,7 @@
 {
   "id": "theme-craft",
   "name": "Craft theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAtomdVersion": "1.11.0",
   "description": "Craft-style: a soft grey window, white rounded page cards, pill tabs and near-black ink.",
   "author": "atomd",
