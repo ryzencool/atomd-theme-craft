@@ -1,6 +1,8 @@
 # Craft for atomd
 
-Craft-style: a soft grey window, white page cards with rounded corners, pill tabs on the window, and near-black ink. Note titles and headings are bold and compact, code blocks sit in a light framed box.
+[简体中文](README.zh-CN.md)
+
+Craft-style: a soft grey frosted window, white page cards with rounded corners, pill tabs on the window, and near-black ink. Note titles and headings are bold and compact, code blocks sit in a light framed box.
 
 ![Craft, light](previews/light.png)
 

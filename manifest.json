@@ -1,9 +1,17 @@
 {
   "id": "theme-craft",
-  "name": "Craft theme",
-  "version": "1.0.1",
+  "name": {
+    "en": "Craft theme",
+    "zh-CN": "Craft 主题",
+    "zh-TW": "Craft 主題"
+  },
+  "version": "1.1.0",
   "minAtomdVersion": "1.11.0",
-  "description": "Craft-style: a soft grey window, white rounded page cards, pill tabs and near-black ink.",
+  "description": {
+    "en": "Craft-style: a soft grey frosted window, white rounded page cards, pill tabs and near-black ink.",
+    "zh-CN": "Craft 风格：浅灰磨砂窗口，白色圆角页面卡片，胶囊标签页，接近纯黑的文字。",
+    "zh-TW": "Craft 風格：淺灰磨砂視窗，白色圓角頁面卡片，膠囊分頁，接近純黑的文字。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
